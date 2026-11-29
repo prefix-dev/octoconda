@@ -3600,6 +3600,17 @@ repository = "lusingander/stu"
 
 [[packages]]
 repository = "lxc/incus"
+platforms = { linux-64      = ['^bin\.linux\.incus\.x86_64$'],
+              linux-aarch64 = ['^bin\.linux\.incus\.aarch64$'],
+              osx-64        = ['^bin\.macos\.incus\.x86_64$'],
+              osx-arm64     = ['^bin\.macos\.incus\.aarch64$'],
+              win-64        = ['^bin\.windows\.incus\.x86_64\.exe$'],
+              win-arm64     = ['^bin\.windows\.incus\.aarch64\.exe$'],
+              linux-32      = "null",
+              win-32        = "null" }
+
+[[packages]]
+repository = "lxc/incus-compose"
 
 [[packages]]
 repository = "lycheeverse/lychee"
