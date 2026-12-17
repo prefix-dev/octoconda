@@ -4555,6 +4555,12 @@ repository = "pivotal-cf/om"
 repository = "pivotal-cf/pivnet-cli"
 
 [[packages]]
+repository = "pkgforge/soar"
+name = "soar-cli"
+release-prefix = "soar"
+executable-name = "soar"
+
+[[packages]]
 repository = "pkgxdev/pkgx"
 
 [[packages]]
