@@ -4416,6 +4416,7 @@ repository = "out-of-cheese-error/the-way"
 
 [[packages]]
 repository = "oven-sh/bun"
+platforms = { linux-64 = '^bun-linux-x64\.zip$', linux-aarch64 = '^bun-linux-aarch64\.zip$' }
 
 [[packages]]
 repository = "ovh/ovhcloud-cli"
